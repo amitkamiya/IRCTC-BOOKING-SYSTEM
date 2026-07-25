@@ -4,8 +4,8 @@ import java.sql.DriverManager;
 
 public class DBConnection {
     private static final String URL = "jdbc:mysql://localhost:3306/irctc";
-    private static final String USER = "root";  // Change this
-    private static final String PASSWORD = "root";  // Change this
+    private static final String USER = "IRCTC";  // Change this
+    private static final String PASSWORD = "Amit@123";  // Change this
 
     public static Connection getConnection() throws Exception {
         Class.forName("com.mysql.cj.jdbc.Driver");
