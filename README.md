@@ -2,7 +2,25 @@
 
 
 
-A console-based \*\*IRCTC Train Booking System\*\* developed using \*\*Core Java\*\* and \*\*MySQL\*\*. The application allows users to search trains, book tickets, cancel reservations, and manage bookings through an interactive command-line interface.
+<p align="center">
+
+&#x20; <img src="https://img.shields.io/badge/Java-17+-orange?style=for-the-badge\&logo=java" />
+
+&#x20; <img src="https://img.shields.io/badge/MySQL-Database-blue?style=for-the-badge\&logo=mysql" />
+
+&#x20; <img src="https://img.shields.io/badge/JDBC-Connectivity-success?style=for-the-badge" />
+
+&#x20; <img src="https://img.shields.io/badge/License-Apache%202.0-green?style=for-the-badge" />
+
+</p>
+
+
+
+<p align="center">
+
+&#x20; <b>A Console-Based Railway Reservation System built using Core Java, JDBC and MySQL.</b>
+
+</p>
 
 
 
@@ -10,25 +28,31 @@ A console-based \*\*IRCTC Train Booking System\*\* developed using \*\*Core Java
 
 
 
-\## 📌 Features
+\# 📖 About The Project
 
 
 
-\- 🚆 View available trains
+The \*\*IRCTC Booking System\*\* is a console-based railway reservation application that demonstrates how \*\*Core Java\*\* integrates with \*\*MySQL\*\* using \*\*JDBC\*\*.
 
-\- 🔍 Search trains by source and destination
 
-\- 🎟 Book train tickets
 
-\- ❌ Cancel booked tickets
+The application allows users to:
 
-\- 📋 View all bookings
 
-\- 💾 Store data permanently using MySQL
 
-\- 🔗 JDBC-based database connectivity
+\- Search available trains
 
-\- 🖥 Menu-driven console application
+\- Book train tickets
+
+\- Cancel reservations
+
+\- View booking history
+
+\- Store all booking data permanently in MySQL
+
+
+
+This project focuses on writing clean Java code while understanding real-world database operations.
 
 
 
@@ -36,21 +60,51 @@ A console-based \*\*IRCTC Train Booking System\*\* developed using \*\*Core Java
 
 
 
-\## 🛠 Tech Stack
+\# ✨ Features
 
 
 
-| Technology | Description |
+\- 🚆 View Available Trains
 
-|------------|-------------|
+\- 🔍 Search Trains
+
+\- 🎫 Book Tickets
+
+\- ❌ Cancel Tickets
+
+\- 📋 View Booking Details
+
+\- 💾 MySQL Database Integration
+
+\- 🔗 JDBC Connectivity
+
+\- 🖥 Console-Based User Interface
+
+\- ⚡ Menu Driven Navigation
+
+
+
+\---
+
+
+
+\# 🛠 Tech Stack
+
+
+
+| Technology | Used |
+
+|------------|------|
 
 | Java | Core Java |
 
-| MySQL | Database |
+| Database | MySQL |
 
-| JDBC | Database Connectivity |
+| Connectivity | JDBC |
 
-| IntelliJ IDEA | Development IDE |
+| IDE | IntelliJ IDEA |
+
+| Version Control | Git \& GitHub |
 
 
 
@@ -58,13 +112,13 @@ A console-based \*\*IRCTC Train Booking System\*\* developed using \*\*Core Java
 
 
 
-\## 📂 Project Structure
+\# 📂 Project Structure
 
 
 
-```
+```text
 
-IRCTC-Booking-System
+IRCTC-BOOKING-SYSTEM
 
 │
 
@@ -100,79 +154,11 @@ IRCTC-Booking-System
 
 
 
-\## 🗄 Database
+\# 🗄 Database
 
 
 
-Create a MySQL database and execute:
-
-
-
-\- `schema.sql`
-
-\- `data.sql`
-
-
-
-These SQL files create the required tables and insert sample data.
-
-
-
-\---
-
-
-
-\## ⚙ Prerequisites
-
-
-
-\- Java JDK 17 or above
-
-\- MySQL Server 8+
-
-\- IntelliJ IDEA (Recommended)
-
-\- MySQL JDBC Driver
-
-
-
-\---
-
-
-
-\## 🚀 How to Run
-
-
-
-\### 1. Clone the Repository
-
-
-
-```bash
-
-git clone https://github.com/your-username/IRCTC-Booking-System.git
-
-```
-
-
-
-\### 2. Open the Project
-
-
-
-Open the project using \*\*IntelliJ IDEA\*\*.
-
-
-
-\### 3. Create Database
-
-
-
-Open MySQL Workbench and create a database.
-
-
-
-Run:
+Run the following SQL files before starting the application.
 
 
 
@@ -184,7 +170,95 @@ schema.sql
 
 
 
-Then execute:
+```
+
+data.sql
+
+```
+
+
+
+These files create all required tables and insert sample data.
+
+
+
+\---
+
+
+
+\# ⚙ Prerequisites
+
+
+
+\- Java JDK 17+
+
+\- MySQL Server
+
+\- IntelliJ IDEA
+
+\- MySQL Connector/J
+
+\- Git
+
+
+
+\---
+
+
+
+\# 🚀 Getting Started
+
+
+
+\## Clone Repository
+
+
+
+```bash
+
+git clone https://github.com/himanshimodi2005/Irctc-Booking-System.git
+
+```
+
+
+
+\---
+
+
+
+\## Open Project
+
+
+
+Open the project in \*\*IntelliJ IDEA\*\*.
+
+
+
+\---
+
+
+
+\## Configure Database
+
+
+
+Create a MySQL database.
+
+
+
+Execute
+
+
+
+```
+
+schema.sql
+
+```
+
+
+
+Then execute
 
 
 
@@ -196,11 +270,7 @@ data.sql
 
 
 
-\### 4. Configure Database
-
-
-
-Update the database credentials inside the project.
+Update the database configuration in your Java code.
 
 
 
@@ -220,19 +290,15 @@ String password = "your\_password";
 
 
 
-\### 5. Add MySQL JDBC Driver
+\---
 
 
 
-Download MySQL Connector/J and add it to your project libraries.
+\## Run Application
 
 
 
-\### 6. Run
-
-
-
-Execute
+Run
 
 
 
@@ -248,21 +314,19 @@ Main.java
 
 
 
-\## 📸 Application Modules
+\# 📸 Modules
 
 
 
-\- View Trains
+\- Train Management
 
-\- Search Train
+\- Passenger Management
 
-\- Book Ticket
+\- Ticket Booking
 
-\- Cancel Ticket
+\- Ticket Cancellation
 
-\- View Booking History
-
-\- Exit
+\- Booking History
 
 
 
@@ -270,49 +334,25 @@ Main.java
 
 
 
-\## 📚 Concepts Used
+\# 💡 Java Concepts Used
 
 
 
-\- Object-Oriented Programming
-
-\- JDBC
-
-\- MySQL
-
-\- DAO Pattern
-
-\- CRUD Operations
-
-\- Exception Handling
+\- Object-Oriented Programming (OOP)
 
 \- Collections
 
-\- Menu-Driven Programming
+\- Exception Handling
 
-
-
-\---
-
-
-
-\## 🎯 Learning Outcomes
-
-
-
-This project demonstrates:
-
-
-
-\- Java and MySQL Integration
-
-\- JDBC Connectivity
+\- JDBC
 
 \- SQL CRUD Operations
 
-\- Console Application Development
+\- DAO Pattern
 
-\- Layered Project Structure
+\- Package Structure
+
+\- MySQL Integration
 
 
 
@@ -320,9 +360,11 @@ This project demonstrates:
 
 
 
-\## 🔮 Future Enhancements
+\# 🔮 Future Improvements
 
 
+
+\- GUI using JavaFX
 
 \- User Authentication
 
@@ -334,15 +376,13 @@ This project demonstrates:
 
 \- PNR Generation
 
-\- Payment Integration
+\- Payment Module
+
+\- Email Notifications
 
 \- Spring Boot Migration
 
-\- REST API Support
-
-\- JWT Authentication
-
-\- React Frontend
+\- REST APIs
 
 
 
@@ -350,17 +390,31 @@ This project demonstrates:
 
 
 
-\## 👨‍💻 Author
+\# 👨‍💻 Author
 
 
 
-\*\*Amit Kumar\*\*
+\## Amit Kumar
 
 
 
-\- GitHub: https://github.com/amitkamiya
+\*\*Computer Science Engineering Student\*\*
 
-\- LinkedIn: https://www.linkedin.com/in/amit-kamiya-150b5928a/
+
+
+🔗 LinkedIn
+
+
+
+https://www.linkedin.com/in/amit-kumar-150b5928a/
+
+
+
+💻 GitHub
+
+
+
+https://github.com/amitkamiya
 
 
 
@@ -368,9 +422,51 @@ This project demonstrates:
 
 
 
-\## ⭐ Support
+\# 🤝 Contributing
 
 
 
-If you found this project helpful, consider giving it a ⭐ on GitHub.
+Contributions are welcome.
+
+
+
+If you have suggestions for improvements, feel free to:
+
+
+
+\- Fork the repository
+
+\- Create a feature branch
+
+\- Commit your changes
+
+\- Open a Pull Request
+
+
+
+\---
+
+
+
+\# ⭐ Support
+
+
+
+If you found this project useful, don't forget to \*\*Star ⭐ the repository\*\*.
+
+
+
+It helps and motivates future development.
+
+
+
+\---
+
+
+
+<p align="center">
+
+Made with ❤️ using Java, JDBC \& MySQL
+
+</p>
 
